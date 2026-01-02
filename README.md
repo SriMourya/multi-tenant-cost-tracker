@@ -80,7 +80,7 @@ This design ensures strict isolation and prevents cross-tenant data access even 
 
 ## API Examples (bash / curl)
 
-### Create Tenant
+Create Tenant
 ```bash
 curl -X POST http://localhost:8080/tenants \
   -H "Content-Type: application/json" \
@@ -89,7 +89,7 @@ curl -X POST http://localhost:8080/tenants \
   }' 
 
 ```
-###Create Team
+Create Team
 ```
 curl -X POST http://localhost:8080/teams \
   -H "Content-Type: application/json" \
@@ -99,13 +99,13 @@ curl -X POST http://localhost:8080/teams \
   }'
 
 ```
-###List Teams
+List Teams
 ```
 curl -X GET http://localhost:8080/teams \
   -H "X-Tenant-Id: <tenant-id>"
 ```
 
-###Submit Cost Record
+Submit Cost Record
 ```
 curl -X POST http://localhost:8080/cost-records \
   -H "Content-Type: application/json" \
@@ -117,19 +117,19 @@ curl -X POST http://localhost:8080/cost-records \
   }'
 ```
 
-###List Cost Records (Date Range)
+List Cost Records (Date Range)
 ```
 curl -X GET "http://localhost:8080/cost-records?from=2025-01-01&to=2025-01-31" \
   -H "X-Tenant-Id: <tenant-id>"
 ```
 
-###Get Total Cost Report
+Get Total Cost Report
 ```
 curl -X GET "http://localhost:8080/reports/total?from=2025-01-01&to=2025-01-31" \
   -H "X-Tenant-Id: <tenant-id>"
 ```
 
-###Get Cost Breakdown by Team
+Get Cost Breakdown by Team
 ```
 curl -X GET "http://localhost:8080/reports/by-team?from=2025-01-01&to=2025-01-31" \
   -H "X-Tenant-Id: <tenant-id>"
