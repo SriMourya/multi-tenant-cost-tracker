@@ -3,7 +3,6 @@
 A Spring Boot backend service to track daily cloud costs for multiple tenants with strict tenant isolation.  
 Each tenant can have multiple teams, and each team can submit daily cost records.
 
----
 
 ## Tech Stack
 
@@ -14,7 +13,6 @@ Each tenant can have multiple teams, and each team can submit daily cost records
 - Gradle (Kotlin DSL, via Wrapper)  
 - Docker & Docker Compose  
 
----
 
 ## How to Run
 
@@ -48,7 +46,7 @@ This design ensures strict isolation and prevents cross-tenant data access even 
 - **409 Conflict** → Duplicate entries (team name, daily cost per team)  
 - Errors are returned in a consistent JSON format  
 
----
+
 
 ## Key Design Decisions
 
@@ -58,7 +56,6 @@ This design ensures strict isolation and prevents cross-tenant data access even 
 - `BigDecimal` used for monetary values to avoid precision loss  
 - UUIDs used for entity identifiers  
 
----
 
 ## Assumptions & Trade-offs
 
@@ -67,7 +64,7 @@ This design ensures strict isolation and prevents cross-tenant data access even 
 - Hibernate auto-DDL used instead of database migrations  
 - Reporting endpoints return aggregated data only  
 
----
+
 
 ## Improvements with More Time
 
